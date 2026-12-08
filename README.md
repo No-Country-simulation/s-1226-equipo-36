@@ -1,3 +1,3 @@
 # Sugerencias técnicas
 
-Texto pendiente.
+Prueba
