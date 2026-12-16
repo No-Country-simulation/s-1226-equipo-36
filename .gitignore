@@ -1,0 +1,25 @@
+@'
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+coverage/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Generated Prisma Client
+backend/src/generated/prisma/
+
+# Local AI coding-agent configuration
+backend/.agents/
+backend/.claude/
+backend/.cursor/
+backend/.devin/
+'@ | Set-Content .gitignore
