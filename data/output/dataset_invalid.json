@@ -1,0 +1,62 @@
+[
+  {
+    "eventId": "evt-inv-001",
+    "userId": "user-101",
+    "timestamp": "2026-12-10T14:30:00Z",
+    "location": "Colombia",
+    "resource": "dashboard",
+    "action": "LOGIN",
+    "status": "SUCCESS"
+  },
+  {
+    "eventId": "evt-inv-002",
+    "userId": "user-102",
+    "timestamp": "2026-12-10T14:31:00Z",
+    "sourceIp": "999.999.1.1",
+    "location": "Perú",
+    "resource": "dashboard",
+    "action": "LOGIN",
+    "status": "SUCCESS"
+  },
+  {
+    "eventId": "evt-inv-003",
+    "userId": "user-103",
+    "timestamp": "10-12-2026 14:32:00",
+    "sourceIp": "190.24.112.8",
+    "location": "Chile",
+    "resource": "cloud-storage",
+    "action": "READ",
+    "status": "SUCCESS"
+  },
+  {
+    "eventId": "evt-inv-004",
+    "userId": "user-104",
+    "timestamp": "2026-12-10T14:33:00Z",
+    "sourceIp": "190.24.112.9",
+    "location": "Argentina",
+    "resource": "billing-service",
+    "action": "DROP_TABLE",
+    "status": "SUCCESS"
+  },
+  {
+    "eventId": "evt-inv-005",
+    "userId": "user-105",
+    "timestamp": "2026-12-10T14:34:00Z",
+    "sourceIp": "190.24.112.10",
+    "location": "México",
+    "resource": "user-profile",
+    "action": "LOGIN",
+    "status": "PENDING"
+  },
+  {
+    "eventId": "evt-inv-006",
+    "userId": "user-106",
+    "timestamp": "2026-12-10T14:35:00Z",
+    "sourceIp": "190.24.112.11",
+    "location": "Colombia",
+    "resource": "dashboard",
+    "action": "LOGIN",
+    "status": "SUCCESS",
+    "isAttack": true
+  }
+]
