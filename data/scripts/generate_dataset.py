@@ -66,6 +66,14 @@ def generate_data(total_events: int = 2000):
             "location": random.choice(NORMAL_COUNTRIES),
             "ip": random_ip("190"),
         }
+    # Usuarios exclusivos para tráfico legítimo (501 al 600)
+    legitimate_users = {}
+    for i in range(501, 601):
+        uid = f"user-{i}"
+        legitimate_users[uid] = {
+            "location": random.choice(NORMAL_COUNTRIES),
+            "ip": random_ip("190"),
+        }
 
     # Escenario 1: Fuerza Bruta (>= 5 LOGIN FAILED en <= 300s) -> 15 casos
     bf_users = [f"user-{u}" for u in random.sample(range(101, 141), n_bf)]
@@ -251,8 +259,8 @@ def generate_data(total_events: int = 2000):
         # Tráfico legítimo de relleno hasta completar total_events
     remaining = max(0, total_events - len(events))
     for _ in range(remaining):
-        uid = random.choice(list(regular_users.keys()))
-        profile = regular_users[uid]
+        uid = random.choice(list(legitimate_users.keys()))  # <-- Cambiar regular_users por legitimate_users
+        profile = legitimate_users[uid]
         # Horario operativo normal: entre 06:00 y 23:59 UTC
         ev_time = datetime(
             2026, 12, random.randint(1, 13),

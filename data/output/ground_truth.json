@@ -1,455 +1,455 @@
 [
   {
-    "eventId":"evt-0107",
-    "userId":"user-421",
-    "expectedScenario":"ANOMALOUS_CREDENTIALS",
-    "expectedSeverity":"HIGH",
-    "description":"3ra IP distinta en 24h y acceso sin historial a admin-panel"
-  },
-  {
-    "eventId":"evt-0108",
-    "userId":"user-416",
-    "expectedScenario":"ANOMALOUS_CREDENTIALS",
-    "expectedSeverity":"HIGH",
-    "description":"3ra IP distinta en 24h y acceso sin historial a admin-panel"
-  },
-  {
-    "eventId":"evt-0109",
-    "userId":"user-414",
-    "expectedScenario":"ANOMALOUS_CREDENTIALS",
-    "expectedSeverity":"HIGH",
-    "description":"3ra IP distinta en 24h y acceso sin historial a admin-panel"
-  },
-  {
-    "eventId":"evt-0128",
-    "userId":"user-224",
-    "expectedScenario":"IMPOSSIBLE_TRAVEL",
-    "expectedSeverity":"HIGH",
-    "description":"Login exitoso desde Perú y luego Alemania en menos de 2 horas"
-  },
-  {
-    "eventId":"evt-0137",
-    "userId":"user-321",
-    "expectedScenario":"UNUSUAL_HOURS",
-    "expectedSeverity":"MEDIUM",
-    "description":"Autenticación exitosa en franja restringida (00:00-05:59 UTC)"
-  },
-  {
-    "eventId":"evt-0142",
-    "userId":"user-120",
-    "expectedScenario":"BRUTE_FORCE",
-    "expectedSeverity":"HIGH",
-    "description":"5to intento fallido consecutivo en menos de 5 minutos"
-  },
-  {
-    "eventId":"evt-0267",
-    "userId":"user-408",
-    "expectedScenario":"ANOMALOUS_CREDENTIALS",
-    "expectedSeverity":"HIGH",
-    "description":"3ra IP distinta en 24h y acceso sin historial a admin-panel"
-  },
-  {
-    "eventId":"evt-0284",
-    "userId":"user-129",
-    "expectedScenario":"BRUTE_FORCE",
-    "expectedSeverity":"HIGH",
-    "description":"5to intento fallido consecutivo en menos de 5 minutos"
-  },
-  {
-    "eventId":"evt-0294",
-    "userId":"user-306",
-    "expectedScenario":"UNUSUAL_HOURS",
-    "expectedSeverity":"MEDIUM",
-    "description":"Autenticación exitosa en franja restringida (00:00-05:59 UTC)"
-  },
-  {
-    "eventId":"evt-0414",
-    "userId":"user-401",
-    "expectedScenario":"ANOMALOUS_CREDENTIALS",
-    "expectedSeverity":"HIGH",
-    "description":"3ra IP distinta en 24h y acceso sin historial a admin-panel"
-  },
-  {
-    "eventId":"evt-0439",
-    "userId":"user-124",
-    "expectedScenario":"BRUTE_FORCE",
-    "expectedSeverity":"HIGH",
-    "description":"5to intento fallido consecutivo en menos de 5 minutos"
-  },
-  {
-    "eventId":"evt-0444",
-    "userId":"user-320",
-    "expectedScenario":"UNUSUAL_HOURS",
-    "expectedSeverity":"MEDIUM",
-    "description":"Autenticación exitosa en franja restringida (00:00-05:59 UTC)"
-  },
-  {
-    "eventId":"evt-0445",
-    "userId":"user-311",
-    "expectedScenario":"UNUSUAL_HOURS",
-    "expectedSeverity":"MEDIUM",
-    "description":"Autenticación exitosa en franja restringida (00:00-05:59 UTC)"
-  },
-  {
-    "eventId":"evt-0446",
-    "userId":"user-310",
-    "expectedScenario":"UNUSUAL_HOURS",
-    "expectedSeverity":"MEDIUM",
-    "description":"Autenticación exitosa en franja restringida (00:00-05:59 UTC)"
-  },
-  {
-    "eventId":"evt-0447",
-    "userId":"user-316",
-    "expectedScenario":"UNUSUAL_HOURS",
-    "expectedSeverity":"MEDIUM",
-    "description":"Autenticación exitosa en franja restringida (00:00-05:59 UTC)"
-  },
-  {
-    "eventId":"evt-0531",
-    "userId":"user-139",
-    "expectedScenario":"BRUTE_FORCE",
-    "expectedSeverity":"HIGH",
-    "description":"5to intento fallido consecutivo en menos de 5 minutos"
-  },
-  {
-    "eventId":"evt-0539",
-    "userId":"user-135",
-    "expectedScenario":"BRUTE_FORCE",
-    "expectedSeverity":"HIGH",
-    "description":"5to intento fallido consecutivo en menos de 5 minutos"
-  },
-  {
-    "eventId":"evt-0552",
-    "userId":"user-223",
-    "expectedScenario":"IMPOSSIBLE_TRAVEL",
-    "expectedSeverity":"HIGH",
-    "description":"Login exitoso desde México y luego Japón en menos de 2 horas"
-  },
-  {
-    "eventId":"evt-0569",
-    "userId":"user-126",
-    "expectedScenario":"BRUTE_FORCE",
-    "expectedSeverity":"HIGH",
-    "description":"5to intento fallido consecutivo en menos de 5 minutos"
-  },
-  {
-    "eventId":"evt-0596",
-    "userId":"user-128",
-    "expectedScenario":"BRUTE_FORCE",
-    "expectedSeverity":"HIGH",
-    "description":"5to intento fallido consecutivo en menos de 5 minutos"
-  },
-  {
-    "eventId":"evt-0598",
-    "userId":"user-203",
-    "expectedScenario":"IMPOSSIBLE_TRAVEL",
-    "expectedSeverity":"HIGH",
-    "description":"Login exitoso desde Colombia y luego China en menos de 2 horas"
-  },
-  {
-    "eventId":"evt-0684",
-    "userId":"user-206",
-    "expectedScenario":"IMPOSSIBLE_TRAVEL",
-    "expectedSeverity":"HIGH",
-    "description":"Login exitoso desde Colombia y luego Corea del Norte en menos de 2 horas"
-  },
-  {
-    "eventId":"evt-0703",
-    "userId":"user-217",
-    "expectedScenario":"IMPOSSIBLE_TRAVEL",
-    "expectedSeverity":"HIGH",
-    "description":"Login exitoso desde Colombia y luego Japón en menos de 2 horas"
-  },
-  {
-    "eventId":"evt-0707",
-    "userId":"user-219",
-    "expectedScenario":"IMPOSSIBLE_TRAVEL",
-    "expectedSeverity":"HIGH",
-    "description":"Login exitoso desde Perú y luego Alemania en menos de 2 horas"
-  },
-  {
-    "eventId":"evt-0711",
-    "userId":"user-220",
-    "expectedScenario":"IMPOSSIBLE_TRAVEL",
-    "expectedSeverity":"HIGH",
-    "description":"Login exitoso desde Chile y luego Japón en menos de 2 horas"
-  },
-  {
-    "eventId":"evt-0720",
-    "userId":"user-202",
-    "expectedScenario":"IMPOSSIBLE_TRAVEL",
-    "expectedSeverity":"HIGH",
-    "description":"Login exitoso desde México y luego China en menos de 2 horas"
-  },
-  {
-    "eventId":"evt-0725",
-    "userId":"user-425",
-    "expectedScenario":"ANOMALOUS_CREDENTIALS",
-    "expectedSeverity":"HIGH",
-    "description":"3ra IP distinta en 24h y acceso sin historial a admin-panel"
-  },
-  {
-    "eventId":"evt-0747",
-    "userId":"user-317",
-    "expectedScenario":"UNUSUAL_HOURS",
-    "expectedSeverity":"MEDIUM",
-    "description":"Autenticación exitosa en franja restringida (00:00-05:59 UTC)"
-  },
-  {
-    "eventId":"evt-0748",
+    "eventId":"evt-0001",
     "userId":"user-305",
     "expectedScenario":"UNUSUAL_HOURS",
     "expectedSeverity":"MEDIUM",
     "description":"Autenticación exitosa en franja restringida (00:00-05:59 UTC)"
   },
   {
-    "eventId":"evt-0885",
-    "userId":"user-218",
-    "expectedScenario":"IMPOSSIBLE_TRAVEL",
-    "expectedSeverity":"HIGH",
-    "description":"Login exitoso desde Perú y luego Corea del Norte en menos de 2 horas"
-  },
-  {
-    "eventId":"evt-0907",
-    "userId":"user-329",
-    "expectedScenario":"UNUSUAL_HOURS",
-    "expectedSeverity":"MEDIUM",
-    "description":"Autenticación exitosa en franja restringida (00:00-05:59 UTC)"
-  },
-  {
-    "eventId":"evt-0908",
-    "userId":"user-312",
-    "expectedScenario":"UNUSUAL_HOURS",
-    "expectedSeverity":"MEDIUM",
-    "description":"Autenticación exitosa en franja restringida (00:00-05:59 UTC)"
-  },
-  {
-    "eventId":"evt-0910",
-    "userId":"user-208",
-    "expectedScenario":"IMPOSSIBLE_TRAVEL",
-    "expectedSeverity":"HIGH",
-    "description":"Login exitoso desde Colombia y luego China en menos de 2 horas"
-  },
-  {
-    "eventId":"evt-0912",
-    "userId":"user-229",
-    "expectedScenario":"IMPOSSIBLE_TRAVEL",
-    "expectedSeverity":"HIGH",
-    "description":"Login exitoso desde Argentina y luego Corea del Norte en menos de 2 horas"
-  },
-  {
-    "eventId":"evt-0913",
-    "userId":"user-328",
-    "expectedScenario":"UNUSUAL_HOURS",
-    "expectedSeverity":"MEDIUM",
-    "description":"Autenticación exitosa en franja restringida (00:00-05:59 UTC)"
-  },
-  {
-    "eventId":"evt-0987",
-    "userId":"user-117",
-    "expectedScenario":"BRUTE_FORCE",
-    "expectedSeverity":"HIGH",
-    "description":"5to intento fallido consecutivo en menos de 5 minutos"
-  },
-  {
-    "eventId":"evt-1055",
-    "userId":"user-323",
-    "expectedScenario":"UNUSUAL_HOURS",
-    "expectedSeverity":"MEDIUM",
-    "description":"Autenticación exitosa en franja restringida (00:00-05:59 UTC)"
-  },
-  {
-    "eventId":"evt-1056",
-    "userId":"user-314",
-    "expectedScenario":"UNUSUAL_HOURS",
-    "expectedSeverity":"MEDIUM",
-    "description":"Autenticación exitosa en franja restringida (00:00-05:59 UTC)"
-  },
-  {
-    "eventId":"evt-1061",
-    "userId":"user-113",
-    "expectedScenario":"BRUTE_FORCE",
-    "expectedSeverity":"HIGH",
-    "description":"5to intento fallido consecutivo en menos de 5 minutos"
-  },
-  {
-    "eventId":"evt-1163",
-    "userId":"user-115",
-    "expectedScenario":"BRUTE_FORCE",
-    "expectedSeverity":"HIGH",
-    "description":"5to intento fallido consecutivo en menos de 5 minutos"
-  },
-  {
-    "eventId":"evt-1193",
-    "userId":"user-410",
-    "expectedScenario":"ANOMALOUS_CREDENTIALS",
-    "expectedSeverity":"HIGH",
-    "description":"3ra IP distinta en 24h y acceso sin historial a admin-panel"
-  },
-  {
-    "eventId":"evt-1194",
-    "userId":"user-418",
-    "expectedScenario":"ANOMALOUS_CREDENTIALS",
-    "expectedSeverity":"HIGH",
-    "description":"3ra IP distinta en 24h y acceso sin historial a admin-panel"
-  },
-  {
-    "eventId":"evt-1212",
-    "userId":"user-309",
-    "expectedScenario":"UNUSUAL_HOURS",
-    "expectedSeverity":"MEDIUM",
-    "description":"Autenticación exitosa en franja restringida (00:00-05:59 UTC)"
-  },
-  {
-    "eventId":"evt-1213",
-    "userId":"user-302",
-    "expectedScenario":"UNUSUAL_HOURS",
-    "expectedSeverity":"MEDIUM",
-    "description":"Autenticación exitosa en franja restringida (00:00-05:59 UTC)"
-  },
-  {
-    "eventId":"evt-1214",
-    "userId":"user-330",
-    "expectedScenario":"UNUSUAL_HOURS",
-    "expectedSeverity":"MEDIUM",
-    "description":"Autenticación exitosa en franja restringida (00:00-05:59 UTC)"
-  },
-  {
-    "eventId":"evt-1356",
-    "userId":"user-319",
-    "expectedScenario":"UNUSUAL_HOURS",
-    "expectedSeverity":"MEDIUM",
-    "description":"Autenticación exitosa en franja restringida (00:00-05:59 UTC)"
-  },
-  {
-    "eventId":"evt-1436",
-    "userId":"user-108",
-    "expectedScenario":"BRUTE_FORCE",
-    "expectedSeverity":"HIGH",
-    "description":"5to intento fallido consecutivo en menos de 5 minutos"
-  },
-  {
-    "eventId":"evt-1468",
-    "userId":"user-211",
-    "expectedScenario":"IMPOSSIBLE_TRAVEL",
-    "expectedSeverity":"HIGH",
-    "description":"Login exitoso desde Chile y luego Rusia en menos de 2 horas"
-  },
-  {
-    "eventId":"evt-1496",
-    "userId":"user-134",
-    "expectedScenario":"BRUTE_FORCE",
-    "expectedSeverity":"HIGH",
-    "description":"5to intento fallido consecutivo en menos de 5 minutos"
-  },
-  {
-    "eventId":"evt-1504",
-    "userId":"user-216",
-    "expectedScenario":"IMPOSSIBLE_TRAVEL",
-    "expectedSeverity":"HIGH",
-    "description":"Login exitoso desde México y luego China en menos de 2 horas"
-  },
-  {
-    "eventId":"evt-1645",
-    "userId":"user-420",
-    "expectedScenario":"ANOMALOUS_CREDENTIALS",
-    "expectedSeverity":"HIGH",
-    "description":"3ra IP distinta en 24h y acceso sin historial a admin-panel"
-  },
-  {
-    "eventId":"evt-1646",
-    "userId":"user-413",
-    "expectedScenario":"ANOMALOUS_CREDENTIALS",
-    "expectedSeverity":"HIGH",
-    "description":"3ra IP distinta en 24h y acceso sin historial a admin-panel"
-  },
-  {
-    "eventId":"evt-1647",
-    "userId":"user-412",
-    "expectedScenario":"ANOMALOUS_CREDENTIALS",
-    "expectedSeverity":"HIGH",
-    "description":"3ra IP distinta en 24h y acceso sin historial a admin-panel"
-  },
-  {
-    "eventId":"evt-1672",
-    "userId":"user-304",
-    "expectedScenario":"UNUSUAL_HOURS",
-    "expectedSeverity":"MEDIUM",
-    "description":"Autenticación exitosa en franja restringida (00:00-05:59 UTC)"
-  },
-  {
-    "eventId":"evt-1673",
-    "userId":"user-225",
-    "expectedScenario":"IMPOSSIBLE_TRAVEL",
-    "expectedSeverity":"HIGH",
-    "description":"Login exitoso desde Argentina y luego Japón en menos de 2 horas"
-  },
-  {
-    "eventId":"evt-1678",
-    "userId":"user-104",
-    "expectedScenario":"BRUTE_FORCE",
-    "expectedSeverity":"HIGH",
-    "description":"5to intento fallido consecutivo en menos de 5 minutos"
-  },
-  {
-    "eventId":"evt-1804",
-    "userId":"user-409",
-    "expectedScenario":"ANOMALOUS_CREDENTIALS",
-    "expectedSeverity":"HIGH",
-    "description":"3ra IP distinta en 24h y acceso sin historial a admin-panel"
-  },
-  {
-    "eventId":"evt-1825",
-    "userId":"user-228",
-    "expectedScenario":"IMPOSSIBLE_TRAVEL",
-    "expectedSeverity":"HIGH",
-    "description":"Login exitoso desde Chile y luego Alemania en menos de 2 horas"
-  },
-  {
-    "eventId":"evt-1831",
-    "userId":"user-307",
-    "expectedScenario":"UNUSUAL_HOURS",
-    "expectedSeverity":"MEDIUM",
-    "description":"Autenticación exitosa en franja restringida (00:00-05:59 UTC)"
-  },
-  {
-    "eventId":"evt-1832",
+    "eventId":"evt-0002",
     "userId":"user-301",
     "expectedScenario":"UNUSUAL_HOURS",
     "expectedSeverity":"MEDIUM",
     "description":"Autenticación exitosa en franja restringida (00:00-05:59 UTC)"
   },
   {
-    "eventId":"evt-1840",
-    "userId":"user-114",
+    "eventId":"evt-0003",
+    "userId":"user-311",
+    "expectedScenario":"UNUSUAL_HOURS",
+    "expectedSeverity":"MEDIUM",
+    "description":"Autenticación exitosa en franja restringida (00:00-05:59 UTC)"
+  },
+  {
+    "eventId":"evt-0112",
+    "userId":"user-404",
+    "expectedScenario":"ANOMALOUS_CREDENTIALS",
+    "expectedSeverity":"HIGH",
+    "description":"3ra IP distinta en 24h y acceso sin historial a admin-panel"
+  },
+  {
+    "eventId":"evt-0113",
+    "userId":"user-425",
+    "expectedScenario":"ANOMALOUS_CREDENTIALS",
+    "expectedSeverity":"HIGH",
+    "description":"3ra IP distinta en 24h y acceso sin historial a admin-panel"
+  },
+  {
+    "eventId":"evt-0134",
+    "userId":"user-226",
+    "expectedScenario":"IMPOSSIBLE_TRAVEL",
+    "expectedSeverity":"HIGH",
+    "description":"Login exitoso desde México y luego China en menos de 2 horas"
+  },
+  {
+    "eventId":"evt-0143",
+    "userId":"user-133",
     "expectedScenario":"BRUTE_FORCE",
     "expectedSeverity":"HIGH",
     "description":"5to intento fallido consecutivo en menos de 5 minutos"
   },
   {
-    "eventId":"evt-1964",
-    "userId":"user-424",
+    "eventId":"evt-0144",
+    "userId":"user-323",
+    "expectedScenario":"UNUSUAL_HOURS",
+    "expectedSeverity":"MEDIUM",
+    "description":"Autenticación exitosa en franja restringida (00:00-05:59 UTC)"
+  },
+  {
+    "eventId":"evt-0145",
+    "userId":"user-315",
+    "expectedScenario":"UNUSUAL_HOURS",
+    "expectedSeverity":"MEDIUM",
+    "description":"Autenticación exitosa en franja restringida (00:00-05:59 UTC)"
+  },
+  {
+    "eventId":"evt-0253",
+    "userId":"user-421",
     "expectedScenario":"ANOMALOUS_CREDENTIALS",
     "expectedSeverity":"HIGH",
     "description":"3ra IP distinta en 24h y acceso sin historial a admin-panel"
   },
   {
-    "eventId":"evt-1965",
-    "userId":"user-430",
+    "eventId":"evt-0426",
+    "userId":"user-306",
+    "expectedScenario":"UNUSUAL_HOURS",
+    "expectedSeverity":"MEDIUM",
+    "description":"Autenticación exitosa en franja restringida (00:00-05:59 UTC)"
+  },
+  {
+    "eventId":"evt-0563",
+    "userId":"user-319",
+    "expectedScenario":"UNUSUAL_HOURS",
+    "expectedSeverity":"MEDIUM",
+    "description":"Autenticación exitosa en franja restringida (00:00-05:59 UTC)"
+  },
+  {
+    "eventId":"evt-0564",
+    "userId":"user-316",
+    "expectedScenario":"UNUSUAL_HOURS",
+    "expectedSeverity":"MEDIUM",
+    "description":"Autenticación exitosa en franja restringida (00:00-05:59 UTC)"
+  },
+  {
+    "eventId":"evt-0569",
+    "userId":"user-113",
+    "expectedScenario":"BRUTE_FORCE",
+    "expectedSeverity":"HIGH",
+    "description":"5to intento fallido consecutivo en menos de 5 minutos"
+  },
+  {
+    "eventId":"evt-0570",
+    "userId":"user-304",
+    "expectedScenario":"UNUSUAL_HOURS",
+    "expectedSeverity":"MEDIUM",
+    "description":"Autenticación exitosa en franja restringida (00:00-05:59 UTC)"
+  },
+  {
+    "eventId":"evt-0571",
+    "userId":"user-329",
+    "expectedScenario":"UNUSUAL_HOURS",
+    "expectedSeverity":"MEDIUM",
+    "description":"Autenticación exitosa en franja restringida (00:00-05:59 UTC)"
+  },
+  {
+    "eventId":"evt-0653",
+    "userId":"user-211",
+    "expectedScenario":"IMPOSSIBLE_TRAVEL",
+    "expectedSeverity":"HIGH",
+    "description":"Login exitoso desde Argentina y luego Corea del Norte en menos de 2 horas"
+  },
+  {
+    "eventId":"evt-0654",
+    "userId":"user-229",
+    "expectedScenario":"IMPOSSIBLE_TRAVEL",
+    "expectedSeverity":"HIGH",
+    "description":"Login exitoso desde Colombia y luego Japón en menos de 2 horas"
+  },
+  {
+    "eventId":"evt-0704",
+    "userId":"user-106",
+    "expectedScenario":"BRUTE_FORCE",
+    "expectedSeverity":"HIGH",
+    "description":"5to intento fallido consecutivo en menos de 5 minutos"
+  },
+  {
+    "eventId":"evt-0707",
+    "userId":"user-209",
+    "expectedScenario":"IMPOSSIBLE_TRAVEL",
+    "expectedSeverity":"HIGH",
+    "description":"Login exitoso desde Perú y luego Rusia en menos de 2 horas"
+  },
+  {
+    "eventId":"evt-0716",
+    "userId":"user-313",
+    "expectedScenario":"UNUSUAL_HOURS",
+    "expectedSeverity":"MEDIUM",
+    "description":"Autenticación exitosa en franja restringida (00:00-05:59 UTC)"
+  },
+  {
+    "eventId":"evt-0814",
+    "userId":"user-126",
+    "expectedScenario":"BRUTE_FORCE",
+    "expectedSeverity":"HIGH",
+    "description":"5to intento fallido consecutivo en menos de 5 minutos"
+  },
+  {
+    "eventId":"evt-0843",
+    "userId":"user-429",
     "expectedScenario":"ANOMALOUS_CREDENTIALS",
     "expectedSeverity":"HIGH",
     "description":"3ra IP distinta en 24h y acceso sin historial a admin-panel"
   },
   {
-    "eventId":"evt-1966",
-    "userId":"user-423",
-    "expectedScenario":"ANOMALOUS_CREDENTIALS",
-    "expectedSeverity":"HIGH",
-    "description":"3ra IP distinta en 24h y acceso sin historial a admin-panel"
+    "eventId":"evt-0863",
+    "userId":"user-325",
+    "expectedScenario":"UNUSUAL_HOURS",
+    "expectedSeverity":"MEDIUM",
+    "description":"Autenticación exitosa en franja restringida (00:00-05:59 UTC)"
   },
   {
-    "eventId":"evt-2000",
+    "eventId":"evt-0868",
     "userId":"user-131",
+    "expectedScenario":"BRUTE_FORCE",
+    "expectedSeverity":"HIGH",
+    "description":"5to intento fallido consecutivo en menos de 5 minutos"
+  },
+  {
+    "eventId":"evt-0989",
+    "userId":"user-213",
+    "expectedScenario":"IMPOSSIBLE_TRAVEL",
+    "expectedSeverity":"HIGH",
+    "description":"Login exitoso desde Chile y luego Japón en menos de 2 horas"
+  },
+  {
+    "eventId":"evt-1004",
+    "userId":"user-419",
+    "expectedScenario":"ANOMALOUS_CREDENTIALS",
+    "expectedSeverity":"HIGH",
+    "description":"3ra IP distinta en 24h y acceso sin historial a admin-panel"
+  },
+  {
+    "eventId":"evt-1005",
+    "userId":"user-405",
+    "expectedScenario":"ANOMALOUS_CREDENTIALS",
+    "expectedSeverity":"HIGH",
+    "description":"3ra IP distinta en 24h y acceso sin historial a admin-panel"
+  },
+  {
+    "eventId":"evt-1024",
+    "userId":"user-215",
+    "expectedScenario":"IMPOSSIBLE_TRAVEL",
+    "expectedSeverity":"HIGH",
+    "description":"Login exitoso desde Perú y luego Rusia en menos de 2 horas"
+  },
+  {
+    "eventId":"evt-1030",
+    "userId":"user-124",
+    "expectedScenario":"BRUTE_FORCE",
+    "expectedSeverity":"HIGH",
+    "description":"5to intento fallido consecutivo en menos de 5 minutos"
+  },
+  {
+    "eventId":"evt-1114",
+    "userId":"user-122",
+    "expectedScenario":"BRUTE_FORCE",
+    "expectedSeverity":"HIGH",
+    "description":"5to intento fallido consecutivo en menos de 5 minutos"
+  },
+  {
+    "eventId":"evt-1142",
+    "userId":"user-140",
+    "expectedScenario":"BRUTE_FORCE",
+    "expectedSeverity":"HIGH",
+    "description":"5to intento fallido consecutivo en menos de 5 minutos"
+  },
+  {
+    "eventId":"evt-1153",
+    "userId":"user-410",
+    "expectedScenario":"ANOMALOUS_CREDENTIALS",
+    "expectedSeverity":"HIGH",
+    "description":"3ra IP distinta en 24h y acceso sin historial a admin-panel"
+  },
+  {
+    "eventId":"evt-1154",
+    "userId":"user-409",
+    "expectedScenario":"ANOMALOUS_CREDENTIALS",
+    "expectedSeverity":"HIGH",
+    "description":"3ra IP distinta en 24h y acceso sin historial a admin-panel"
+  },
+  {
+    "eventId":"evt-1155",
+    "userId":"user-408",
+    "expectedScenario":"ANOMALOUS_CREDENTIALS",
+    "expectedSeverity":"HIGH",
+    "description":"3ra IP distinta en 24h y acceso sin historial a admin-panel"
+  },
+  {
+    "eventId":"evt-1156",
+    "userId":"user-402",
+    "expectedScenario":"ANOMALOUS_CREDENTIALS",
+    "expectedSeverity":"HIGH",
+    "description":"3ra IP distinta en 24h y acceso sin historial a admin-panel"
+  },
+  {
+    "eventId":"evt-1171",
+    "userId":"user-139",
+    "expectedScenario":"BRUTE_FORCE",
+    "expectedSeverity":"HIGH",
+    "description":"5to intento fallido consecutivo en menos de 5 minutos"
+  },
+  {
+    "eventId":"evt-1185",
+    "userId":"user-330",
+    "expectedScenario":"UNUSUAL_HOURS",
+    "expectedSeverity":"MEDIUM",
+    "description":"Autenticación exitosa en franja restringida (00:00-05:59 UTC)"
+  },
+  {
+    "eventId":"evt-1314",
+    "userId":"user-415",
+    "expectedScenario":"ANOMALOUS_CREDENTIALS",
+    "expectedSeverity":"HIGH",
+    "description":"3ra IP distinta en 24h y acceso sin historial a admin-panel"
+  },
+  {
+    "eventId":"evt-1340",
+    "userId":"user-223",
+    "expectedScenario":"IMPOSSIBLE_TRAVEL",
+    "expectedSeverity":"HIGH",
+    "description":"Login exitoso desde Chile y luego Corea del Norte en menos de 2 horas"
+  },
+  {
+    "eventId":"evt-1351",
+    "userId":"user-127",
+    "expectedScenario":"BRUTE_FORCE",
+    "expectedSeverity":"HIGH",
+    "description":"5to intento fallido consecutivo en menos de 5 minutos"
+  },
+  {
+    "eventId":"evt-1431",
+    "userId":"user-109",
+    "expectedScenario":"BRUTE_FORCE",
+    "expectedSeverity":"HIGH",
+    "description":"5to intento fallido consecutivo en menos de 5 minutos"
+  },
+  {
+    "eventId":"evt-1464",
+    "userId":"user-218",
+    "expectedScenario":"IMPOSSIBLE_TRAVEL",
+    "expectedSeverity":"HIGH",
+    "description":"Login exitoso desde Chile y luego Rusia en menos de 2 horas"
+  },
+  {
+    "eventId":"evt-1470",
+    "userId":"user-418",
+    "expectedScenario":"ANOMALOUS_CREDENTIALS",
+    "expectedSeverity":"HIGH",
+    "description":"3ra IP distinta en 24h y acceso sin historial a admin-panel"
+  },
+  {
+    "eventId":"evt-1495",
+    "userId":"user-317",
+    "expectedScenario":"UNUSUAL_HOURS",
+    "expectedSeverity":"MEDIUM",
+    "description":"Autenticación exitosa en franja restringida (00:00-05:59 UTC)"
+  },
+  {
+    "eventId":"evt-1500",
+    "userId":"user-120",
+    "expectedScenario":"BRUTE_FORCE",
+    "expectedSeverity":"HIGH",
+    "description":"5to intento fallido consecutivo en menos de 5 minutos"
+  },
+  {
+    "eventId":"evt-1502",
+    "userId":"user-314",
+    "expectedScenario":"UNUSUAL_HOURS",
+    "expectedSeverity":"MEDIUM",
+    "description":"Autenticación exitosa en franja restringida (00:00-05:59 UTC)"
+  },
+  {
+    "eventId":"evt-1503",
+    "userId":"user-208",
+    "expectedScenario":"IMPOSSIBLE_TRAVEL",
+    "expectedSeverity":"HIGH",
+    "description":"Login exitoso desde Colombia y luego Corea del Norte en menos de 2 horas"
+  },
+  {
+    "eventId":"evt-1504",
+    "userId":"user-321",
+    "expectedScenario":"UNUSUAL_HOURS",
+    "expectedSeverity":"MEDIUM",
+    "description":"Autenticación exitosa en franja restringida (00:00-05:59 UTC)"
+  },
+  {
+    "eventId":"evt-1505",
+    "userId":"user-308",
+    "expectedScenario":"UNUSUAL_HOURS",
+    "expectedSeverity":"MEDIUM",
+    "description":"Autenticación exitosa en franja restringida (00:00-05:59 UTC)"
+  },
+  {
+    "eventId":"evt-1603",
+    "userId":"user-121",
+    "expectedScenario":"BRUTE_FORCE",
+    "expectedSeverity":"HIGH",
+    "description":"5to intento fallido consecutivo en menos de 5 minutos"
+  },
+  {
+    "eventId":"evt-1673",
+    "userId":"user-210",
+    "expectedScenario":"IMPOSSIBLE_TRAVEL",
+    "expectedSeverity":"HIGH",
+    "description":"Login exitoso desde Chile y luego China en menos de 2 horas"
+  },
+  {
+    "eventId":"evt-1769",
+    "userId":"user-203",
+    "expectedScenario":"IMPOSSIBLE_TRAVEL",
+    "expectedSeverity":"HIGH",
+    "description":"Login exitoso desde Chile y luego Alemania en menos de 2 horas"
+  },
+  {
+    "eventId":"evt-1801",
+    "userId":"user-205",
+    "expectedScenario":"IMPOSSIBLE_TRAVEL",
+    "expectedSeverity":"HIGH",
+    "description":"Login exitoso desde Chile y luego Corea del Norte en menos de 2 horas"
+  },
+  {
+    "eventId":"evt-1808",
+    "userId":"user-414",
+    "expectedScenario":"ANOMALOUS_CREDENTIALS",
+    "expectedSeverity":"HIGH",
+    "description":"3ra IP distinta en 24h y acceso sin historial a admin-panel"
+  },
+  {
+    "eventId":"evt-1809",
+    "userId":"user-406",
+    "expectedScenario":"ANOMALOUS_CREDENTIALS",
+    "expectedSeverity":"HIGH",
+    "description":"3ra IP distinta en 24h y acceso sin historial a admin-panel"
+  },
+  {
+    "eventId":"evt-1841",
+    "userId":"user-219",
+    "expectedScenario":"IMPOSSIBLE_TRAVEL",
+    "expectedSeverity":"HIGH",
+    "description":"Login exitoso desde Chile y luego Corea del Norte en menos de 2 horas"
+  },
+  {
+    "eventId":"evt-1842",
+    "userId":"user-327",
+    "expectedScenario":"UNUSUAL_HOURS",
+    "expectedSeverity":"MEDIUM",
+    "description":"Autenticación exitosa en franja restringida (00:00-05:59 UTC)"
+  },
+  {
+    "eventId":"evt-1843",
+    "userId":"user-322",
+    "expectedScenario":"UNUSUAL_HOURS",
+    "expectedSeverity":"MEDIUM",
+    "description":"Autenticación exitosa en franja restringida (00:00-05:59 UTC)"
+  },
+  {
+    "eventId":"evt-1844",
+    "userId":"user-320",
+    "expectedScenario":"UNUSUAL_HOURS",
+    "expectedSeverity":"MEDIUM",
+    "description":"Autenticación exitosa en franja restringida (00:00-05:59 UTC)"
+  },
+  {
+    "eventId":"evt-1928",
+    "userId":"user-224",
+    "expectedScenario":"IMPOSSIBLE_TRAVEL",
+    "expectedSeverity":"HIGH",
+    "description":"Login exitoso desde Colombia y luego Rusia en menos de 2 horas"
+  },
+  {
+    "eventId":"evt-1940",
+    "userId":"user-220",
+    "expectedScenario":"IMPOSSIBLE_TRAVEL",
+    "expectedSeverity":"HIGH",
+    "description":"Login exitoso desde Argentina y luego Alemania en menos de 2 horas"
+  },
+  {
+    "eventId":"evt-1955",
+    "userId":"user-138",
+    "expectedScenario":"BRUTE_FORCE",
+    "expectedSeverity":"HIGH",
+    "description":"5to intento fallido consecutivo en menos de 5 minutos"
+  },
+  {
+    "eventId":"evt-1977",
+    "userId":"user-403",
+    "expectedScenario":"ANOMALOUS_CREDENTIALS",
+    "expectedSeverity":"HIGH",
+    "description":"3ra IP distinta en 24h y acceso sin historial a admin-panel"
+  },
+  {
+    "eventId":"evt-1983",
+    "userId":"user-119",
     "expectedScenario":"BRUTE_FORCE",
     "expectedSeverity":"HIGH",
     "description":"5to intento fallido consecutivo en menos de 5 minutos"
