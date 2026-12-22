@@ -6,9 +6,10 @@ import {
 } from './detection.config.js';
 import { DETECTION_RULES } from './rules/detection-rule.js';
 import type { DetectionRule } from './rules/detection-rule.js';
+import { impossibleTravelRule } from './rules/impossible-travel.rule.js';
 
 
-const rules: DetectionRule[] = [];
+const rules: DetectionRule[] = [impossibleTravelRule];
 
 @Module({
   providers: [
