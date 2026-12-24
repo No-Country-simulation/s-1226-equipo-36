@@ -6,10 +6,11 @@ import {
 } from './detection.config.js';
 import { DETECTION_RULES } from './rules/detection-rule.js';
 import type { DetectionRule } from './rules/detection-rule.js';
+import { bruteForceRule } from './rules/brute-force.rule.js';
 import { impossibleTravelRule } from './rules/impossible-travel.rule.js';
 
 
-const rules: DetectionRule[] = [impossibleTravelRule];
+const rules: DetectionRule[] = [bruteForceRule, impossibleTravelRule];
 
 @Module({
   providers: [
